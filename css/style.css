@@ -41,7 +41,7 @@ body::before {
   background-position: top center, top center;
   background-size: cover, cover;
   background-blend-mode: multiply, normal;
-  opacity: .55;
+  opacity: .72;
   -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 95%);
   mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 95%);
 }

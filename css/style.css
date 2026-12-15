@@ -180,7 +180,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 10px 30px rgba(47,69,56,.08);
 }
 .hero-sub { font-size: 1.1rem; color: var(--ink-soft); max-width: 540px; margin: 0 auto 1.8em; }
-.hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
 
 /* ===== Sections ===== */
 .section { padding: 90px 0; }

@@ -17,9 +17,8 @@ mainNav.querySelectorAll('a').forEach((link) => {
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// QR code — currently points at the booking section of this page.
-// Update QR_TARGET_URL once the site has a real domain / booking link.
-const QR_TARGET_URL = window.location.href.split('#')[0] + '#booking';
+// QR code — points directly to the live Google Calendar booking page.
+const QR_TARGET_URL = 'https://calendar.app.google/jj2oP2Ufa4Q8FgFU6';
 const qrEl = document.getElementById('qrcode');
 if (qrEl && window.QRCode) {
   new QRCode(qrEl, {
@@ -28,17 +27,5 @@ if (qrEl && window.QRCode) {
     height: 140,
     colorDark: '#2f4538',
     colorLight: '#ffffff',
-  });
-}
-
-// Booking fallback button also scrolls to the embed area
-const bookingLink = document.getElementById('booking-fallback-link');
-if (bookingLink) {
-  bookingLink.addEventListener('click', (e) => {
-    const embed = document.querySelector('.booking-embed');
-    if (embed) {
-      e.preventDefault();
-      embed.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
   });
 }

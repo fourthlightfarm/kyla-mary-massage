@@ -368,6 +368,13 @@ a { color: inherit; text-decoration: none; }
   border-radius: 14px;
   text-align: center;
 }
+.portal-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.portal-card-actions .btn.small { margin-top: 0; }
 .portal-card p { color: #dde3d6; }
 .portal-card .btn-ghost {
   color: #fff;

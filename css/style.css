@@ -28,18 +28,22 @@ body {
 }
 body::before {
   content: "";
-  position: fixed;
-  inset: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1400px;
   z-index: -1;
   background-image:
     url('../assets/hemlock-branch.webp'),
     linear-gradient(135deg, var(--blush) 0%, var(--hydrangea) 55%, var(--sage) 100%);
   background-repeat: no-repeat, no-repeat;
-  background-position: center, center;
+  background-position: top center, top center;
   background-size: cover, cover;
   background-blend-mode: multiply, normal;
-  background-attachment: fixed, fixed;
-  opacity: .4;
+  opacity: .55;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 95%);
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 95%);
 }
 
 h1, h2, h3, blockquote {
@@ -159,7 +163,7 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  background: rgba(250,247,240,.93);
+  background: rgba(250,247,240,.9);
 }
 .hero-content {
   max-width: 680px;
@@ -173,12 +177,12 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== Sections ===== */
 .section { padding: 90px 0; }
-.section-about { background: rgba(250,247,240,.93); }
-.section-credentials { background: rgba(238,241,230,.93); }
-.section-services { background: rgba(250,247,240,.93); }
-.section-affiliates { background: rgba(238,241,230,.93); }
-.section-booking { background: rgba(250,247,240,.93); }
-.section-portal { background: rgba(47,69,56,.93); color: #f1efe6; }
+.section-about { background: rgba(250,247,240,.9); }
+.section-credentials { background: var(--sage-light); }
+.section-services { background: var(--cream); }
+.section-affiliates { background: var(--sage-light); }
+.section-booking { background: var(--cream); }
+.section-portal { background: var(--forest); color: #f1efe6; }
 .section-portal h2, .section-portal h3 { color: #fff; }
 .section-portal .eyebrow { color: #c9d6c3; }
 .section-portal .portal-intro { color: #dde3d6; max-width: 620px; margin: 0 auto 2.5em; }
@@ -399,7 +403,7 @@ a { color: inherit; text-decoration: none; }
 .handle { font-family: var(--font-serif); font-size: 1.2rem; font-style: italic; color: #fff; }
 
 /* Footer */
-.site-footer { background: rgba(34,50,41,.93); color: #e8e4d6; padding: 56px 0 24px; }
+.site-footer { background: var(--forest-deep); color: #e8e4d6; padding: 56px 0 24px; }
 .footer-inner {
   display: flex;
   flex-direction: column;

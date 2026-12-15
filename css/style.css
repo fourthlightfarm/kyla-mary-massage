@@ -91,9 +91,9 @@ a { color: inherit; text-decoration: none; }
   border-bottom: 1px solid rgba(47,69,56,.08);
 }
 .header-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 16px 24px;
+  width: 100%;
+  margin: 0;
+  padding: 16px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -144,20 +144,35 @@ a { color: inherit; text-decoration: none; }
   flex-direction: column;
   justify-content: flex-start;
 }
-.hero-botanicals { position: absolute; top: 0; right: 0; opacity: .9; pointer-events: none; }
-.hemlock-branch { width: 160px; height: auto; }
+.hero-branch-bg {
+  position: absolute;
+  right: -40px;
+  bottom: -50px;
+  width: 560px;
+  max-width: 52%;
+  aspect-ratio: 1448 / 1086;
+  background-image:
+    url('../assets/hemlock-branch.webp'),
+    linear-gradient(135deg, var(--blush) 0%, var(--hydrangea) 55%, var(--sage) 100%);
+  background-repeat: no-repeat, no-repeat;
+  background-position: center, center;
+  background-size: contain, cover;
+  background-blend-mode: multiply, normal;
+  opacity: .4;
+  -webkit-mask-image: radial-gradient(ellipse at 62% 55%, rgba(0,0,0,1) 35%, rgba(0,0,0,0) 78%);
+  mask-image: radial-gradient(ellipse at 62% 55%, rgba(0,0,0,1) 35%, rgba(0,0,0,0) 78%);
+  pointer-events: none;
+}
 
 .hero-content {
   max-width: 680px;
-  margin: 40px auto 60px;
+  margin: 40px auto 100px;
   text-align: center;
   position: relative;
   z-index: 2;
 }
 .hero-sub { font-size: 1.1rem; color: var(--ink-soft); max-width: 540px; margin: 0 auto 1.8em; }
 .hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-
-.hero-field { display: block; width: 100%; height: auto; margin-top: auto; }
 
 /* ===== Sections ===== */
 .section { padding: 90px 0; }
@@ -407,5 +422,5 @@ a { color: inherit; text-decoration: none; }
   }
   .main-nav.open { display: flex; }
   .nav-toggle { display: flex; }
-  .hemlock-branch { width: 100px; }
+  .hero-branch-bg { background-size: 480px auto; background-position: bottom -20px right -40px; }
 }

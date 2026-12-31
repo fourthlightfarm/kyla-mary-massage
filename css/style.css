@@ -200,7 +200,23 @@ a { color: inherit; text-decoration: none; }
   gap: 56px;
   align-items: center;
 }
-.about-media svg { width: 100%; height: auto; display: block; }
+.about-photo-frame {
+  background: linear-gradient(160deg, var(--sage-light), var(--cream));
+  border-radius: 24px;
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-photo {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 16px 40px rgba(47,69,56,.18);
+  display: block;
+}
 
 .mission-box {
   margin-top: 28px;
